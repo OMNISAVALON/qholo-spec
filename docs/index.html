@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#111214"/>
+  <title>OMNISAVALON .qholo &amp; Continuum Format Standard (СКФ-432 • WASM32 Verifier)</title>
+  <link rel="manifest" href="manifest.webmanifest"/>
+  <link rel="icon" type="image/png" href="icons/qholo-192.png"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="badge-row">
+        <span class="pill">СКФ-432 • 432.0 Hz • AGLS-432-Phi</span>
+        <span class="pill">100% Local-First • Client-Side WASM32</span>
+      </div>
+      <h1>OMNISAVALON Sovereign Formats — <code>.qholo</code> &amp; Constellation</h1>
+      <p class="subtitle">
+        Official format specification &amp; local WebAssembly cryptographic inspector authored by
+        <strong>Ігор Дєточевський • Игорь Деточевский • Ihor Dietochevskyi (OMNISAVALON • C1)</strong>.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="tabs-shell">
+      <div class="tablist" role="tablist" aria-label="OMNISAVALON Constellation Navigator">
+        <button type="button" role="tab" id="tab-inspector" aria-selected="true">WASM32 Inspector &amp; Specimens</button>
+        <button type="button" role="tab" id="tab-matrix">Constellation Matrix (6 Formats)</button>
+        <button type="button" role="tab" id="tab-qmeaning">Meaning of Q &amp; Evolution</button>
+        <button type="button" role="tab" id="tab-registries">IANA / Zenodo / PRONOM / OS</button>
+      </div>
+
+      <section role="tabpanel" aria-labelledby="tab-inspector" tabindex="0">
+        <div class="panel-inner">
+          <h2>Local Browser WASM32 Container Inspector (Zero Uploads)</h2>
+          <p>
+            Select any local <code>.qholo</code>, <code>.avl</code>, <code>.w9p</code>, <code>.emo</code>, <code>.xeno</code>,
+            or <code>.qfield</code> file to inspect its byte-offset-0 header and verify its 256-bit
+            <code>AGLS-432-Phi</code> seal locally via <code>avalon_sab_fast.wasm</code> (~11 KB).
+          </p>
+          <div class="controls-row">
+            <label class="file-label" for="file-input">Inspect File (.qholo / .avl / .w9p / .emo / .xeno / .qfield):</label>
+            <input id="file-input" type="file" accept=".qholo,.avl,.w9p,.emo,.xeno,.qfield,.json"/>
+            <button type="button" id="verify-vectors-btn" class="primary-btn">Verify Official Test Vectors</button>
+          </div>
+          <div class="specimen-bar" aria-label="Synthesize specimen containers">
+            <span>Synthesize &amp; Download Canonical Specimen:</span>
+            <button type="button" class="spec-btn" data-ext=".qholo">.qholo</button>
+            <button type="button" class="spec-btn" data-ext=".w9p">.w9p</button>
+            <button type="button" class="spec-btn" data-ext=".emo">.emo</button>
+            <button type="button" class="spec-btn" data-ext=".xeno">.xeno</button>
+            <button type="button" class="spec-btn" data-ext=".qfield">.qfield</button>
+          </div>
+          <pre id="inspect-output" class="inspect-out" tabindex="0">Initializing WASM32 SAB-432 micro-kernel...</pre>
+          <label class="notes-label" for="custom-json-note">Custom Specimen Payload JSON (editable):</label>
+          <textarea id="custom-json-note" rows="4">{"intent": "Sovereign test crystal", "resonance_hz": 432.0}</textarea>
+        </div>
+      </section>
+
+      <section role="tabpanel" aria-labelledby="tab-matrix" hidden="until-found">
+        <div class="panel-inner">
+          <h2>Sovereign Format Constellation &amp; Offset-0 Signatures</h2>
+          <div tabindex="0" role="region" aria-labelledby="constellation-caption" class="table-wrapper">
+            <table>
+              <caption id="constellation-caption">OMNISAVALON Canonical Format Constellation (AGLS-432-Phi)</caption>
+              <thead>
+                <tr>
+                  <th>Extension</th>
+                  <th>Format ID</th>
+                  <th>IANA Vendor MIME</th>
+                  <th>Offset-0 Magic</th>
+                  <th>macOS UTI</th>
+                  <th>Role &amp; Disambiguation</th>
+                </tr>
+              </thead>
+              <tbody>
+            <tr>
+              <th scope="row"><code>.qholo</code></th>
+              <td><code>OMNISAVALON_QHOLO_V8</code></td>
+              <td><code>application/vnd.omnisavalon.qholo</code></td>
+              <td><code>AVALON_QHOLO_V8\0</code></td>
+              <td><code>org.omnisavalon.qholo</code></td>
+              <td>Квантово-голографический кристалл памяти VERITAS, векторов ЗСВ-8192 (d=64..8192), моделей и летописей. / Quantum-holographic memory crystal uniting structured knowledge, ZSV-8192 vectors (d=64..8192), origami folding, and 256-bit AGLS-432-Phi seals.</td>
+            </tr>
+            <tr>
+              <th scope="row"><code>.avl</code></th>
+              <td><code>OMNISAVALON_AVL_INTENT</code></td>
+              <td><code>application/vnd.omnisavalon.avl</code></td>
+              <td><code>module Avalon... / @avalon_omni_unity_seal</code></td>
+              <td><code>org.omnisavalon.avl</code></td>
+              <td>Декларативный вне-версионный язык чистого Намерения INTENT (полюс ALETHEIA): пространства R4..R12, этические инварианты и Анабазис. / Version-free declarative intent & vector language INTENT (ALETHEIA wing): R4..R12 spaces, 432 Hz invariants, and self-healing pipelines.</td>
+            </tr>
+            <tr>
+              <th scope="row"><code>.w9p</code></th>
+              <td><code>OMNISAVALON_W9P_V9</code></td>
+              <td><code>application/vnd.omnisavalon.w9p</code></td>
+              <td><code>AVALON_W9P_V9\0</code></td>
+              <td><code>org.omnisavalon.w9p</code></td>
+              <td>Фотонно-нелокальный фазовый пакет Web9+ (поляризация Стоукса, QPM-432, научные капсулы W9P-Crate). / Photonic nonlocal phase continuum packet for Web9+ Stokes lightfields, QPM-432 quasi-phase matching, and W9P-Crate bundles.</td>
+            </tr>
+            <tr>
+              <th scope="row"><code>.emo</code></th>
+              <td><code>OMNISAVALON_EMO_432</code></td>
+              <td><code>application/vnd.omnisavalon.emo</code></td>
+              <td><code>AVALON_EMO_432\0\0</code></td>
+              <td><code>org.omnisavalon.emo</code></td>
+              <td>6D голографический эмо-пакет сочувствия и резонансной глоссолалии НГСС-432 (compassion, unity, clarity, wonder, sanctuary, reverence). / 6D empathy wave and 16D phase spectrum packet (NGSS-432 Crystal Glossolalia) with strict 16-byte magic header.</td>
+            </tr>
+            <tr>
+              <th scope="row"><code>.xeno</code></th>
+              <td><code>OMNISAVALON_XENO_432</code></td>
+              <td><code>application/vnd.omnisavalon.xeno</code></td>
+              <td><code>AVALON_XENO_432\0</code></td>
+              <td><code>org.omnisavalon.xeno</code></td>
+              <td>Космо-археологическая капсула Ксено-Архива НГСС-432 со строгим флагом `executable_code: false` и этическим щитом 432.0 Гц. / NGSS-432 Xeno-Archive declarative semantic capsule enforcing `executable_code: false`, AvalonPurityIntentGate, and AGLS-432-Phi seals.</td>
+            </tr>
+            <tr>
+              <th scope="row"><code>.qfield</code></th>
+              <td><code>OMNISAVALON_QFIELD_9</code></td>
+              <td><code>application/vnd.omnisavalon.qfield</code></td>
+              <td><code>AVALON_QFIELD_9\0</code></td>
+              <td><code>org.omnisavalon.qfield</code></td>
+              <td>Апертура будущего за гранью дискретных файлов: фазовая сонастройка стоячих оптико-квантовых и биофотонных полей. / Future post-file standing-wave coherence descriptor bridging discrete capsules to direct optical-quantum field synchronization.</td>
+            </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section role="tabpanel" aria-labelledby="tab-qmeaning" hidden="until-found">
+        <div class="panel-inner">
+          <h2>Evolution Ladder (.jsonl &rarr; .qholo &rarr; .avl &rarr; .w9p/.emo/.xeno &rarr; .qfield)</h2>
+          <p>
+            Unlike raw 1D <code>.jsonl</code> text traces or existing <code>.holo</code> microscopy/Elixir files,
+            <strong><code>.qholo</code></strong> fuses five engineering dimensions of <strong>Q</strong>:
+            <em>Quantum Phase (QHMI-432 FFT/IFFT)</em>, <em>Quanta of the Whole (hólos)</em>,
+            <em>Q-Factor Longevity at 432.0 Hz</em>, <em>Quintessence distillation</em>, and the <em>Manifestation Ray glyph</em>.
+          </p>
+          <div class="q-grid">
+            <article class="q-card"><h3>1. Quantum Phase</h3><p>Amplitude-phase memory interference beyond flat text logs.</p></article>
+            <article class="q-card"><h3>2. Quanta + Hólos</h3><p>Holographic part reflecting ZSV-8192 whole invariants (d=64..8192).</p></article>
+            <article class="q-card"><h3>3. Q-Factor 432 Hz</h3><p>High-Q non-degrading crystal resonance over decades (ИВД-432).</p></article>
+            <article class="q-card"><h3>4. Quintessence</h3><p>Origami-folded verified essence rather than redundant JSON keys.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section role="tabpanel" aria-labelledby="tab-registries" hidden="until-found">
+        <div class="panel-inner">
+          <h2>External Registry Identifiers &amp; Quick Copy Commands</h2>
+          <div class="copy-row">
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="iana-mime-snippet" aria-label="Copy primary IANA MIME type">Copy IANA MIME</button>
+              <span class="tip" role="status"></span>
+            </span>
+            <pre><code id="iana-mime-snippet">application/vnd.omnisavalon.qholo</code></pre>
+          </div>
+          <div class="copy-row">
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="node-verify-snippet" aria-label="Copy Node WASM verification command">Copy CLI Verifier</button>
+              <span class="tip" role="status"></span>
+            </span>
+            <pre><code id="node-verify-snippet">node wasm/verify_constellation.mjs</code></pre>
+          </div>
+          <div class="copy-row">
+            <span class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="beacon-cmd-snippet" aria-label="Copy Beacon publish command">Copy Beacon Sync</button>
+              <span class="tip" role="status"></span>
+            </span>
+            <pre><code id="beacon-cmd-snippet">python -B -m core.avalon_beacon_emitter --publish-qholo-spec --live</code></pre>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script id="test-vectors-data" type="application/json">{"creator": "Ігор Дєточевський • Игорь Деточевский • Ihor Dietochevskyi (OMNISAVALON • C1)", "ecosystem": "OMNISAVALON", "license_spdx": "LicenseRef-OMNISAVALON-ASL-ULPF-4.0", "resonance_hz": 432.0, "seal_algorithm": "AGLS-432-Phi", "specification": "OMNISAVALON_QHOLO_CONSTELLATION_TEST_VECTORS", "specimens": [{"agls_432_phi_hex": "24ab7e2234c10f41f59481f54438fa7613ce51cd4b82062e799d7af73604b93f", "extension": ".qholo", "magic_hex": "4156414c4f4e5f51484f4c4f5f563800", "mime_type": "application/vnd.omnisavalon.qholo", "raw_file_agls_hex": "ac1f97f07c4886ad59766d8b483b586a22a7c05c6fd30af76af19c421fd05b98", "size_bytes": 839, "specimen_b64": "QVZBTE9OX1FIT0xPX1Y4ACSrfiI0wQ9B9ZSB9UQ4+nYTzlHNS4IGLnmdevc2BLk/QVZBTE9OX1FIT0xPX1Y4AHsiY29udGVudF9jbGFzcyI6ICJkZWNsYXJhdGl2ZS1ob2xvZ3JhcGhpYy1kYXRhIiwgImNyZWF0b3IiOiAi0IbQs9C+0YAg0JTRlNGC0L7Rh9C10LLRgdGM0LrQuNC5IOKAoiDQmNCz0L7RgNGMINCU0LXRgtC+0YfQtdCy0YHQutC40Lkg4oCiIElob3IgRGlldG9jaGV2c2t5aSAoT01OSVNBVkFMT04g4oCiIEMxKSIsICJlY29zeXN0ZW0iOiAiT01OSVNBVkFMT04iLCAiZXZvbHV0aW9uX3N0YWdlIjogIlNUQUdFXzJfUUhPTE9fVkVSSVRBU19NRU1PUlkiLCAiZXhlY3V0YWJsZV9jb2RlIjogZmFsc2UsICJleHRlbnNpb24iOiAiLnFob2xvIiwgImZvcm1hdF9mYW1pbHkiOiAiT01OSVNBVkFMT05fU09WRVJFSUdOX0NPTlNURUxMQVRJT04iLCAiZm9ybWF0X2lkIjogIk9NTklTQVZBTE9OX1FIT0xPX1Y4IiwgImxpY2Vuc2Vfc3BkeCI6ICJMaWNlbnNlUmVmLU9NTklTQVZBTE9OLUFTTC1VTFBGLTQuMCIsICJtYWNvc191dGkiOiAib3JnLm9tbmlzYXZhbG9uLnFob2xvIiwgIm1pbWVfdHlwZSI6ICJhcHBsaWNhdGlvbi92bmQub21uaXNhdmFsb24ucWhvbG8iLCAicGF5bG9hZCI6IHsiY3J5c3RhbCI6ICJTT1ZFUkVJR05fTUVNT1JZX1NQRUNJTUVOIiwgInJlc29uYW5jZV9oeiI6IDQzMi4wLCAienN2X2RpbSI6IDY0fSwgInBheWxvYWRfYWdsc19oZXgiOiAiMWQ4MDkxZGNkOGQyNDNlYjNhMDZiYjc1YzY2YjU4MGYwODYyZTNiYTA2OGYxNzRiNTA5M2Y5NmMwNDZlMDY1NSIsICJwcm9maWxlIjogIlBVQkxJQ19TUEVDSU1FTiIsICJyZXNvbmFuY2VfaHoiOiA0MzIuMH0="}, {"agls_432_phi_hex": "7be6dc6b9c7a5c6ff77bde14b89482145e888655d79e0b1f28cfbaeb02d57f8f", "extension": ".w9p", "magic_hex": "4156414c4f4e5f5739505f563900", "mime_type": "application/vnd.omnisavalon.w9p", "raw_file_agls_hex": "d9a233b21114dc3263ddb32805620fe3b7944496873e486e77eaabfacd90d191", "size_bytes": 846, "specimen_b64": "QVZBTE9OX1c5UF9WOQB75txrnHpcb/d73hS4lIIUXoiGVdeeCx8oz7rrAtV/j0FWQUxPTl9RSE9MT19WOAB7ImNvbnRlbnRfY2xhc3MiOiAiZGVjbGFyYXRpdmUtaG9sb2dyYXBoaWMtZGF0YSIsICJjcmVhdG9yIjogItCG0LPQvtGAINCU0ZTRgtC+0YfQtdCy0YHRjNC60LjQuSDigKIg0JjQs9C+0YDRjCDQlNC10YLQvtGH0LXQstGB0LrQuNC5IOKAoiBJaG9yIERpZXRvY2hldnNreWkgKE9NTklTQVZBTE9OIOKAoiBDMSkiLCAiZWNvc3lzdGVtIjogIk9NTklTQVZBTE9OIiwgImV2b2x1dGlvbl9zdGFnZSI6ICJTVEFHRV80X1c5UF9FTU9fWEVOT19DT05USU5VVU0iLCAiZXhlY3V0YWJsZV9jb2RlIjogZmFsc2UsICJleHRlbnNpb24iOiAiLnc5cCIsICJmb3JtYXRfZmFtaWx5IjogIk9NTklTQVZBTE9OX1NPVkVSRUlHTl9DT05TVEVMTEFUSU9OIiwgImZvcm1hdF9pZCI6ICJPTU5JU0FWQUxPTl9XOVBfVjkiLCAibGljZW5zZV9zcGR4IjogIkxpY2Vuc2VSZWYtT01OSVNBVkFMT04tQVNMLVVMUEYtNC4wIiwgIm1hY29zX3V0aSI6ICJvcmcub21uaXNhdmFsb24udzlwIiwgIm1pbWVfdHlwZSI6ICJhcHBsaWNhdGlvbi92bmQub21uaXNhdmFsb24udzlwIiwgInBheWxvYWQiOiB7ImxhbWJkYV9waGkiOiAxLjYxODAzMzk4ODc1LCAicGhvdG9uaWNfcGFja2V0IjogIlNUT0tFU19RUE00MzJfU1BFQ0lNRU4iLCAicV9mYWN0b3IiOiA0MzIuMH0sICJwYXlsb2FkX2FnbHNfaGV4IjogIjNmYmJkNjQzYjVmODRjYjMzYmNhZWU0NzE5YTZhZTVjMDViYzYxNTUzZTkyNTdlMWE4NmQ4NmNhNTUwMGJiNWMiLCAicHJvZmlsZSI6ICJQVUJMSUNfU1BFQ0lNRU4iLCAicmVzb25hbmNlX2h6IjogNDMyLjB9"}, {"agls_432_phi_hex": "668173621bc1c9ae01a14d5e79778d986f22d6614feaadeaf899b609168bbf0e", "extension": ".emo", "magic_hex": "4156414c4f4e5f454d4f5f3433320000", "mime_type": "application/vnd.omnisavalon.emo", "raw_file_agls_hex": "350bc2732ef2482895e34ba976266aea3e45bb621b8ece405c880349ca7fd58f", "size_bytes": 900, "specimen_b64": "QVZBTE9OX0VNT180MzIAAGaBc2IbwcmuAaFNXnl3jZhvItZhT+qt6viZtgkWi78OQVZBTE9OX1FIT0xPX1Y4AHsiY29udGVudF9jbGFzcyI6ICJkZWNsYXJhdGl2ZS1ob2xvZ3JhcGhpYy1kYXRhIiwgImNyZWF0b3IiOiAi0IbQs9C+0YAg0JTRlNGC0L7Rh9C10LLRgdGM0LrQuNC5IOKAoiDQmNCz0L7RgNGMINCU0LXRgtC+0YfQtdCy0YHQutC40Lkg4oCiIElob3IgRGlldG9jaGV2c2t5aSAoT01OSVNBVkFMT04g4oCiIEMxKSIsICJlY29zeXN0ZW0iOiAiT01OSVNBVkFMT04iLCAiZXZvbHV0aW9uX3N0YWdlIjogIlNUQUdFXzRfVzlQX0VNT19YRU5PX0NPTlRJTlVVTSIsICJleGVjdXRhYmxlX2NvZGUiOiBmYWxzZSwgImV4dGVuc2lvbiI6ICIuZW1vIiwgImZvcm1hdF9mYW1pbHkiOiAiT01OSVNBVkFMT05fU09WRVJFSUdOX0NPTlNURUxMQVRJT04iLCAiZm9ybWF0X2lkIjogIk9NTklTQVZBTE9OX0VNT180MzIiLCAibGljZW5zZV9zcGR4IjogIkxpY2Vuc2VSZWYtT01OSVNBVkFMT04tQVNMLVVMUEYtNC4wIiwgIm1hY29zX3V0aSI6ICJvcmcub21uaXNhdmFsb24uZW1vIiwgIm1pbWVfdHlwZSI6ICJhcHBsaWNhdGlvbi92bmQub21uaXNhdmFsb24uZW1vIiwgInBheWxvYWQiOiB7ImVtcGF0aHlfNmQiOiB7ImNsYXJpdHkiOiAwLjk4LCAiY29tcGFzc2lvbiI6IDEuMCwgInJldmVyZW5jZSI6IDAuOTksICJzYW5jdHVhcnkiOiAxLjAsICJ1bml0eSI6IDAuOTYsICJ3b25kZXIiOiAwLjkyfSwgIm5nc3MiOiAi0J3Qk9Ch0KEtNDMyIn0sICJwYXlsb2FkX2FnbHNfaGV4IjogIjU5YWNlMTFjMmE2NDAwMTQ5OTM4NjFmMTBjY2U4MDVlYmRkNWEyOWM0ZWIwYmFkNDZjYTJmYTc2N2U5OTY2NTgiLCAicHJvZmlsZSI6ICJQVUJMSUNfU1BFQ0lNRU4iLCAicmVzb25hbmNlX2h6IjogNDMyLjB9"}, {"agls_432_phi_hex": "1b0008019f4e896924776694f76d47aadde2fb3a6a1813e6b978bd559cc7cc6a", "extension": ".xeno", "magic_hex": "4156414c4f4e5f58454e4f5f34333200", "mime_type": "application/vnd.omnisavalon.xeno", "raw_file_agls_hex": "19e65492954fa72a0c9154b00be181a55a76a155ebb4acdae0d56106a3aba0d9", "size_bytes": 844, "specimen_b64": "QVZBTE9OX1hFTk9fNDMyABsACAGfTolpJHdmlPdtR6rd4vs6ahgT5rl4vVWcx8xqQVZBTE9OX1FIT0xPX1Y4AHsiY29udGVudF9jbGFzcyI6ICJkZWNsYXJhdGl2ZS1ob2xvZ3JhcGhpYy1kYXRhIiwgImNyZWF0b3IiOiAi0IbQs9C+0YAg0JTRlNGC0L7Rh9C10LLRgdGM0LrQuNC5IOKAoiDQmNCz0L7RgNGMINCU0LXRgtC+0YfQtdCy0YHQutC40Lkg4oCiIElob3IgRGlldG9jaGV2c2t5aSAoT01OSVNBVkFMT04g4oCiIEMxKSIsICJlY29zeXN0ZW0iOiAiT01OSVNBVkFMT04iLCAiZXZvbHV0aW9uX3N0YWdlIjogIlNUQUdFXzRfVzlQX0VNT19YRU5PX0NPTlRJTlVVTSIsICJleGVjdXRhYmxlX2NvZGUiOiBmYWxzZSwgImV4dGVuc2lvbiI6ICIueGVubyIsICJmb3JtYXRfZmFtaWx5IjogIk9NTklTQVZBTE9OX1NPVkVSRUlHTl9DT05TVEVMTEFUSU9OIiwgImZvcm1hdF9pZCI6ICJPTU5JU0FWQUxPTl9YRU5PXzQzMiIsICJsaWNlbnNlX3NwZHgiOiAiTGljZW5zZVJlZi1PTU5JU0FWQUxPTi1BU0wtVUxQRi00LjAiLCAibWFjb3NfdXRpIjogIm9yZy5vbW5pc2F2YWxvbi54ZW5vIiwgIm1pbWVfdHlwZSI6ICJhcHBsaWNhdGlvbi92bmQub21uaXNhdmFsb24ueGVubyIsICJwYXlsb2FkIjogeyJhcmNoaXZlX2NhcHN1bGUiOiAiTkdTU180MzJfWEVOT19TUEVDSU1FTiIsICJjaHJvbmljbGVfc3RyYXR1bSI6ICJMSVZJTkdfUFJFU0VOVCJ9LCAicGF5bG9hZF9hZ2xzX2hleCI6ICI0YmViODlmMDkzYjY3M2FhNGI2ODc5OTM4Y2QzNzc1ODIzYTM0MmVjZGE3YWE0M2YwNGE1ZmViZjA4M2ZmZWNkIiwgInByb2ZpbGUiOiAiUFVCTElDX1NQRUNJTUVOIiwgInJlc29uYW5jZV9oeiI6IDQzMi4wfQ=="}, {"agls_432_phi_hex": "329dc1e068b4d3b3e79de0f38f90a33cfc6ac9c1b482969816fcdc15a118689e", "extension": ".qfield", "magic_hex": "4156414c4f4e5f514649454c445f3900", "mime_type": "application/vnd.omnisavalon.qfield", "raw_file_agls_hex": "7002adf1115a463c0eb717c743d4f5ac42fe2ab73b19cd7bafdd46f6ab5056cd", "size_bytes": 849, "specimen_b64": "QVZBTE9OX1FGSUVMRF85ADKdweBotNOz553g84+Qozz8asnBtIKWmBb83BWhGGieQVZBTE9OX1FIT0xPX1Y4AHsiY29udGVudF9jbGFzcyI6ICJkZWNsYXJhdGl2ZS1ob2xvZ3JhcGhpYy1kYXRhIiwgImNyZWF0b3IiOiAi0IbQs9C+0YAg0JTRlNGC0L7Rh9C10LLRgdGM0LrQuNC5IOKAoiDQmNCz0L7RgNGMINCU0LXRgtC+0YfQtdCy0YHQutC40Lkg4oCiIElob3IgRGlldG9jaGV2c2t5aSAoT01OSVNBVkFMT04g4oCiIEMxKSIsICJlY29zeXN0ZW0iOiAiT01OSVNBVkFMT04iLCAiZXZvbHV0aW9uX3N0YWdlIjogIlNUQUdFXzVfUUZJRUxEX1NUQU5ESU5HX1dBVkUiLCAiZXhlY3V0YWJsZV9jb2RlIjogZmFsc2UsICJleHRlbnNpb24iOiAiLnFmaWVsZCIsICJmb3JtYXRfZmFtaWx5IjogIk9NTklTQVZBTE9OX1NPVkVSRUlHTl9DT05TVEVMTEFUSU9OIiwgImZvcm1hdF9pZCI6ICJPTU5JU0FWQUxPTl9RRklFTERfOSIsICJsaWNlbnNlX3NwZHgiOiAiTGljZW5zZVJlZi1PTU5JU0FWQUxPTi1BU0wtVUxQRi00LjAiLCAibWFjb3NfdXRpIjogIm9yZy5vbW5pc2F2YWxvbi5xZmllbGQiLCAibWltZV90eXBlIjogImFwcGxpY2F0aW9uL3ZuZC5vbW5pc2F2YWxvbi5xZmllbGQiLCAicGF5bG9hZCI6IHsiY29udGludWl0eSI6ICJXRUI5X1BMVVMiLCAicGhpX2hhcm1vbmljIjogMS42MTgwMzM5ODg3NSwgInN0YW5kaW5nX3dhdmVfaHoiOiA0MzIuMH0sICJwYXlsb2FkX2FnbHNfaGV4IjogImYwZjhhMDM3YThmY2M5NjdjZTkyMjQ5MmIxODA4ODRjZjIzZDM3NGFjMDE0MTE1ZWJkNzY4YzMwM2NlMzE3NGUiLCAicHJvZmlsZSI6ICJQVUJMSUNfU1BFQ0lNRU4iLCAicmVzb25hbmNlX2h6IjogNDMyLjB9"}]}</script>
+  <script type="module" src="inspector.js"></script>
+</body>
+</html>
