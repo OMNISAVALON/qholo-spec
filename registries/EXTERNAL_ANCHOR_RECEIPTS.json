@@ -1,0 +1,228 @@
+{
+  "success": false,
+  "sovereign_code": "СКФ-432",
+  "creator": "Ігор Дєточевський • Игорь Деточевский • Ihor Dietochevskyi (OMNISAVALON • C1)",
+  "dry_run": false,
+  "recorded_utc": "2026-11-27T21:41:07.072719+00:00",
+  "opentimestamps_bitcoin": {
+    "success": false,
+    "protocol": "OpenTimestamps (Bitcoin Calendar PendingAttestation)",
+    "dry_run": false,
+    "anchored_count": 0,
+    "receipts": [
+      {
+        "artifact": "README.md",
+        "sha256_hex": "eff63e15fb459dfd220d4813bf59d7b6806349c0dee54e3a999b0430405c4a46",
+        "agls_432_phi_hex": "5b4064a1c78f85becf9545d708e8626db7463ea3cfbd9cc8780ad880b423793f",
+        "success": false,
+        "calendar_url": "",
+        "ots_size_bytes": 0,
+        "verified_ots_magic": false,
+        "ots_rel_path": "",
+        "ots_proof_b64": "",
+        "errors": [
+          "https://a.pool.opentimestamps.org/digest: invalid_ots_magic",
+          "https://b.pool.opentimestamps.org/digest: invalid_ots_magic",
+          "https://alice.btc.calendar.opentimestamps.org/digest: invalid_ots_magic"
+        ]
+      },
+      {
+        "artifact": "constellation_test_vectors.json",
+        "sha256_hex": "fa4f8925438f2f4dd52c4f6aa57d6baf6209afd9035373df1fab501c4b2a247a",
+        "agls_432_phi_hex": "ceffbdf50de5af6accb592ec51debd2344a780962d95acbc10bcd8c0d98a6935",
+        "success": false,
+        "calendar_url": "",
+        "ots_size_bytes": 0,
+        "verified_ots_magic": false,
+        "ots_rel_path": "",
+        "ots_proof_b64": "",
+        "errors": [
+          "https://a.pool.opentimestamps.org/digest: invalid_ots_magic",
+          "https://b.pool.opentimestamps.org/digest: invalid_ots_magic",
+          "https://alice.btc.calendar.opentimestamps.org/digest: invalid_ots_magic"
+        ]
+      },
+      {
+        "artifact": "OMNISAVALON-QHolo-Constellation-Specimens.zip",
+        "sha256_hex": "0984f94ce6508b16434e373e17209145452428bf02454e4e07494749d9403f60",
+        "agls_432_phi_hex": "40eaf58f201c4ddb8ee371cad33d6b82f7dfec8cd0460066a975d52185dfea11",
+        "success": false,
+        "calendar_url": "",
+        "ots_size_bytes": 0,
+        "verified_ots_magic": false,
+        "ots_rel_path": "",
+        "ots_proof_b64": "",
+        "errors": [
+          "https://a.pool.opentimestamps.org/digest: invalid_ots_magic",
+          "https://b.pool.opentimestamps.org/digest: invalid_ots_magic",
+          "https://alice.btc.calendar.opentimestamps.org/digest: invalid_ots_magic"
+        ]
+      },
+      {
+        "artifact": "PRIOR_ART_MANIFEST.json",
+        "sha256_hex": "8e16dc0f897c0133ef4d5a93eb943d56d0baedf162b97a73b533d70607c56209",
+        "agls_432_phi_hex": "3dd48eef835a0af067d98228a6d2aa10886daf5db280dfd77dc30aea9c2d4126",
+        "success": false,
+        "calendar_url": "",
+        "ots_size_bytes": 0,
+        "verified_ots_magic": false,
+        "ots_rel_path": "",
+        "ots_proof_b64": "",
+        "errors": [
+          "https://a.pool.opentimestamps.org/digest: invalid_ots_magic",
+          "https://b.pool.opentimestamps.org/digest: invalid_ots_magic",
+          "https://alice.btc.calendar.opentimestamps.org/digest: invalid_ots_magic"
+        ]
+      }
+    ],
+    "elapsed_ms": 12283.9715
+  },
+  "software_heritage_swhid": {
+    "success": true,
+    "all_succeeded": true,
+    "provider": "Software Heritage (SWHID)",
+    "dry_run": false,
+    "origins": [
+      {
+        "origin_url": "https://github.com/OMNISAVALON/qholo-spec",
+        "id": 2701969,
+        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2701969/",
+        "save_request_status": "accepted",
+        "save_task_status": "pending",
+        "save_request_date": "2026-11-27T21:40:34.827977+00:00",
+        "snapshot_swhid": null,
+        "success": true
+      },
+      {
+        "origin_url": "https://github.com/OMNISAVALON/prior-art-chronicle",
+        "id": 2701970,
+        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2701970/",
+        "save_request_status": "accepted",
+        "save_task_status": "pending",
+        "save_request_date": "2026-11-27T21:40:35.400638+00:00",
+        "snapshot_swhid": null,
+        "success": true
+      },
+      {
+        "origin_url": "https://github.com/OMNISAVALON/avalon-shifter",
+        "id": 2701971,
+        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2701971/",
+        "save_request_status": "accepted",
+        "save_task_status": "pending",
+        "save_request_date": "2026-11-27T21:40:35.982604+00:00",
+        "snapshot_swhid": null,
+        "success": true
+      }
+    ],
+    "elapsed_ms": 1784.1715
+  },
+  "wayback_machine": {
+    "provider": "Internet Archive Wayback Machine",
+    "dry_run": false,
+    "snapshots": [
+      {
+        "url": "https://github.com/OMNISAVALON/qholo-spec",
+        "success": false,
+        "note": "The read operation timed out"
+      },
+      {
+        "url": "https://omnisavalon-qholo-spec.static.hf.space/",
+        "success": false,
+        "note": "The read operation timed out"
+      }
+    ],
+    "elapsed_ms": 30754.8361
+  },
+  "windows_hkcu_registration": {
+    "supported": true,
+    "registered": true,
+    "platform": "win32",
+    "classes_subkey": "Software\\Classes",
+    "prog_id": "OMNISAVALON.AvalonVeritas.Document",
+    "extensions": [
+      ".avl",
+      ".qholo",
+      ".w9p",
+      ".emo",
+      ".xeno",
+      ".qfield",
+      ".jsonl"
+    ],
+    "command": "\"C:\\Program Files\\Python312\\pythonw.exe\" \"C:\\avalon.veritas\\app.py\" --open \"%1\"",
+    "icon": "\"C:\\avalon.veritas\\avalon_veritas.ico\",0"
+  },
+  "gated_next_actions": {
+    "iana_media_type": {
+      "success": true,
+      "dry_run": true,
+      "provider": "IANA Media Types (RFC 6838)",
+      "form_url": "https://www.iana.org/form/media-types",
+      "mime_type": "application/vnd.omnisavalon.qholo",
+      "fields_count": 28,
+      "fields_preview": {
+        "url": "",
+        "contact_name": "Ihor Dietochevskyi (Ігор Дєточевський / OMNISAVALON)",
+        "contact_email": "<creator-email-pending>",
+        "medianame": "application",
+        "subtype": "vnd.",
+        "shortname": "omnisavalon.qholo",
+        "mediatypes": "N/A",
+        "optparameters": "profile (optional string selector for container domain profile, never 'q')",
+        "encoding": "binary",
+        "encoding_notes": "16/14-byte offset-0 ASCII+NUL magic header + 32-byte AGLS-432-Phi seal + Origami-folded UTF-8 JSON envelope.",
+        "security": "Non-executable declarative container format enforcing executable_code=false in its canonical schema. Parsers must not evaluate payload data as code and should verify the embedded 32-byte AGLS-432-Phi seal prior to deserialization.",
+        "interop": "Platform-independent UTF-8/little-endian structure verified across Python, Rust (#![no_std]), and WASM32 reference verifiers. Globally collision-free extension distinct from HREM Research's TEM plug-in (.dm3/.dm4) and unrelated .holo microscopy/Elixir files.",
+        "spec": "https://github.com/OMNISAVALON/qholo-spec",
+        "apps": "Quantum-holographic memory crystal uniting structured knowledge, ZSV-8192 vectors (d=64..8192), origami folding, and 256-bit AGLS-432-Phi seals. Used across AVALON.OS, Avalon.Veritas, and OMNISAVALON tools.",
+        "fragment_identifier": "N/A",
+        "usage_restrictions": "None for reading/parsing; conformance with official OMNISAVALON brand requires valid offset-0 signature and AGLS-432-Phi verification.",
+        "provisional_registration": "No",
+        "deprecated_alias": "",
+        "magic": "AVALON_QHOLO_V8\\0 (hex 4156414c4f4e5f51484f4c4f5f563800 at offset 0)",
+        "ext": "qholo",
+        "filecode": "org.omnisavalon.qholo",
+        "oids": "",
+        "intent": "COMMON",
+        "usage": "Public specification published openly via OMNISAVALON/qholo-spec and Hugging Face.",
+        "general": "Globally collision-free extension distinct from HREM Research's TEM plug-in (.dm3/.dm4) and unrelated .holo microscopy/Elixir files.",
+        "coname": "Ihor Dietochevskyi (OMNISAVALON)",
+        "comail": "<creator-email-pending>",
+        "control": "Ihor Dietochevskyi (Ігор Дєточевський) / OMNISAVALON retains change control."
+      }
+    },
+    "zenodo_doi": {
+      "success": true,
+      "dry_run": true,
+      "provider": "Zenodo CERN",
+      "api_base": "https://zenodo.org/api",
+      "token_configured": false,
+      "files_planned": [
+        "OMNISAVALON-QHolo-Constellation-Specimens.zip",
+        "README.md"
+      ],
+      "metadata": {
+        "title": "OMNISAVALON .qholo & Sovereign Continuum Format Constellation Specification (SKF-432)",
+        "upload_type": "software",
+        "publication_date": "2026-11-27",
+        "creators": [
+          {
+            "name": "Dietochevskyi, Ihor",
+            "affiliation": "OMNISAVALON (Prague, Czech Republic)"
+          }
+        ],
+        "description": "Canonical technical specification, byte-offset-0 magic signatures, JSON Schema, IANA/PRONOM/OS definitions, and standalone WASM32 AGLS-432-Phi verifier for .qholo, .avl, .w9p, .emo, .xeno, and .qfield.",
+        "access_right": "open",
+        "license": "other-open",
+        "keywords": [
+          "qholo",
+          "OMNISAVALON",
+          "AVALON.OS",
+          "AGLS-432-Phi",
+          "holographic memory",
+          "RFC 6838"
+        ]
+      }
+    }
+  },
+  "elapsed_ms": 44828.5499
+}
