@@ -1,81 +1,65 @@
 {
-  "success": false,
+  "success": true,
   "sovereign_code": "СКФ-432",
   "creator": "Ігор Дєточевський • Игорь Деточевский • Ihor Dietochevskyi (OMNISAVALON • C1)",
   "dry_run": false,
-  "recorded_utc": "2026-11-27T21:41:07.072719+00:00",
+  "recorded_utc": "2026-11-27T21:43:17.103760+00:00",
   "opentimestamps_bitcoin": {
-    "success": false,
+    "success": true,
     "protocol": "OpenTimestamps (Bitcoin Calendar PendingAttestation)",
     "dry_run": false,
-    "anchored_count": 0,
+    "anchored_count": 4,
     "receipts": [
       {
         "artifact": "README.md",
         "sha256_hex": "eff63e15fb459dfd220d4813bf59d7b6806349c0dee54e3a999b0430405c4a46",
         "agls_432_phi_hex": "5b4064a1c78f85becf9545d708e8626db7463ea3cfbd9cc8780ad880b423793f",
-        "success": false,
-        "calendar_url": "",
-        "ots_size_bytes": 0,
-        "verified_ots_magic": false,
-        "ots_rel_path": "",
-        "ots_proof_b64": "",
-        "errors": [
-          "https://a.pool.opentimestamps.org/digest: invalid_ots_magic",
-          "https://b.pool.opentimestamps.org/digest: invalid_ots_magic",
-          "https://alice.btc.calendar.opentimestamps.org/digest: invalid_ots_magic"
-        ]
+        "success": true,
+        "calendar_url": "https://a.pool.opentimestamps.org/digest",
+        "ots_size_bytes": 272,
+        "verified_ots_magic": true,
+        "ots_rel_path": "registries/ots/README.md.ots",
+        "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI7/Y+FftFnf0iDUgTv1nXtoBjScDe5U46mZsEMEBcSkbwCF42nIBQnGsxCPAQTsT6E/ZK7Tyms7MXk4T5kwjxIGcuwP56DtYAdzkkmO7k3Oucn2BXArDuPdXNcRXIAlciCPEgJWKzBRudKdny+Lq9zpqfRsnPpZXnECrX1WpjFj53q7gI8CD9Kfp4BL67RaH3j57GlE9tmPA8HRvXvPhGWRnQfnU59AjxBGsJ+V/wCMFJk9wl0zCAAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+        "errors": []
       },
       {
         "artifact": "constellation_test_vectors.json",
         "sha256_hex": "fa4f8925438f2f4dd52c4f6aa57d6baf6209afd9035373df1fab501c4b2a247a",
         "agls_432_phi_hex": "ceffbdf50de5af6accb592ec51debd2344a780962d95acbc10bcd8c0d98a6935",
-        "success": false,
-        "calendar_url": "",
-        "ots_size_bytes": 0,
-        "verified_ots_magic": false,
-        "ots_rel_path": "",
-        "ots_proof_b64": "",
-        "errors": [
-          "https://a.pool.opentimestamps.org/digest: invalid_ots_magic",
-          "https://b.pool.opentimestamps.org/digest: invalid_ots_magic",
-          "https://alice.btc.calendar.opentimestamps.org/digest: invalid_ots_magic"
-        ]
+        "success": true,
+        "calendar_url": "https://a.pool.opentimestamps.org/digest",
+        "ots_size_bytes": 237,
+        "verified_ots_magic": true,
+        "ots_rel_path": "registries/ots/constellation_test_vectors.json.ots",
+        "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI+k+JJUOPL03VLE9qpX1rr2IJr9kDU3PfH6tQHEsqJHrwCG2laZk9hhB/CPAQ6OgoaVdK+5HSf2nlL/+hcgjwILkKGRt3dP3bmxK3W7vbRekhdtiwPZDPZh5gVYt0oM/vCPEgYPG+IxGJ6ooZ1+wwQQZzaqZI43wMxdrOXMIIoGBaMlAI8QRrCflg8AiIBEDAMhyxLQCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn",
+        "errors": []
       },
       {
         "artifact": "OMNISAVALON-QHolo-Constellation-Specimens.zip",
-        "sha256_hex": "0984f94ce6508b16434e373e17209145452428bf02454e4e07494749d9403f60",
-        "agls_432_phi_hex": "40eaf58f201c4ddb8ee371cad33d6b82f7dfec8cd0460066a975d52185dfea11",
-        "success": false,
-        "calendar_url": "",
-        "ots_size_bytes": 0,
-        "verified_ots_magic": false,
-        "ots_rel_path": "",
-        "ots_proof_b64": "",
-        "errors": [
-          "https://a.pool.opentimestamps.org/digest: invalid_ots_magic",
-          "https://b.pool.opentimestamps.org/digest: invalid_ots_magic",
-          "https://alice.btc.calendar.opentimestamps.org/digest: invalid_ots_magic"
-        ]
+        "sha256_hex": "7bcc5bb363ae816ab6cee2d509805dd5f72119a5c31fad736855300e9fa86216",
+        "agls_432_phi_hex": "18ff9f9a99b18ebcc4155aca2a1194b6ef27c94d6e7f15e024166976d4a0e159",
+        "success": true,
+        "calendar_url": "https://a.pool.opentimestamps.org/digest",
+        "ots_size_bytes": 272,
+        "verified_ots_magic": true,
+        "ots_rel_path": "registries/ots/OMNISAVALON-QHolo-Constellation-Specimens.zip.ots",
+        "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIe8xbs2OugWq2zuLVCYBd1fchGaXDH61zaFUwDp+oYhbwCFSiINvUmTKqCPAQYly+k6UUtIzS1ihJny2d5wjxIBe3FAvSntdpwiQ1704EBz/V7q1PTrHwj7AUmQs6q8KkCPEg5cpQlOMwTH8YLtihTTxq/VoG6lzzHhiPZA1fafaBbScI8CCYCdBs7I8wCBnByoAxV8Lx+dOQ5RrmglGWExQfxXNZZQjxBGsJ+WHwCITyyck1XIorAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+        "errors": []
       },
       {
         "artifact": "PRIOR_ART_MANIFEST.json",
-        "sha256_hex": "8e16dc0f897c0133ef4d5a93eb943d56d0baedf162b97a73b533d70607c56209",
-        "agls_432_phi_hex": "3dd48eef835a0af067d98228a6d2aa10886daf5db280dfd77dc30aea9c2d4126",
-        "success": false,
-        "calendar_url": "",
-        "ots_size_bytes": 0,
-        "verified_ots_magic": false,
-        "ots_rel_path": "",
-        "ots_proof_b64": "",
-        "errors": [
-          "https://a.pool.opentimestamps.org/digest: invalid_ots_magic",
-          "https://b.pool.opentimestamps.org/digest: invalid_ots_magic",
-          "https://alice.btc.calendar.opentimestamps.org/digest: invalid_ots_magic"
-        ]
+        "sha256_hex": "47447de8a89a7d0e7dc81972242e273b1503302b4790b1c59efa507fb397a64a",
+        "agls_432_phi_hex": "8d67bb21acfbf46167480489513b7065dbfffa742a8f23e68dae5ca5abac0837",
+        "success": true,
+        "calendar_url": "https://a.pool.opentimestamps.org/digest",
+        "ots_size_bytes": 237,
+        "verified_ots_magic": true,
+        "ots_rel_path": "registries/ots/PRIOR_ART_MANIFEST.json.ots",
+        "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIR0R96KiafQ59yBlyJC4nOxUDMCtHkLHFnvpQf7OXpkrwCJDGdrGnLdhoCPAQGQb+QMR/J4Qa5SW85ugXZQjwIKYlnQqH7FY9lc9zWkcXC6KPrId6CyyT7mnMlJDc19lyCPEgaV+/m6ak0IUQNEYBbn1wTFOa2fUOfi3gMB+tIw73cWUI8QRrCfli8AgZz0Hz3yG22QCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn",
+        "errors": []
       }
     ],
-    "elapsed_ms": 12283.9715
+    "elapsed_ms": 4358.7212
   },
   "software_heritage_swhid": {
     "success": true,
@@ -85,36 +69,36 @@
     "origins": [
       {
         "origin_url": "https://github.com/OMNISAVALON/qholo-spec",
-        "id": 2701969,
-        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2701969/",
+        "id": 2701974,
+        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2701974/",
         "save_request_status": "accepted",
         "save_task_status": "pending",
-        "save_request_date": "2026-11-27T21:40:34.827977+00:00",
+        "save_request_date": "2026-11-27T21:42:59.375253+00:00",
         "snapshot_swhid": null,
         "success": true
       },
       {
         "origin_url": "https://github.com/OMNISAVALON/prior-art-chronicle",
-        "id": 2701970,
-        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2701970/",
+        "id": 2701975,
+        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2701975/",
         "save_request_status": "accepted",
         "save_task_status": "pending",
-        "save_request_date": "2026-11-27T21:40:35.400638+00:00",
+        "save_request_date": "2026-11-27T21:43:00.179156+00:00",
         "snapshot_swhid": null,
         "success": true
       },
       {
         "origin_url": "https://github.com/OMNISAVALON/avalon-shifter",
-        "id": 2701971,
-        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2701971/",
+        "id": 2701976,
+        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2701976/",
         "save_request_status": "accepted",
         "save_task_status": "pending",
-        "save_request_date": "2026-11-27T21:40:35.982604+00:00",
+        "save_request_date": "2026-11-27T21:43:01.184378+00:00",
         "snapshot_swhid": null,
         "success": true
       }
     ],
-    "elapsed_ms": 1784.1715
+    "elapsed_ms": 2348.9277
   },
   "wayback_machine": {
     "provider": "Internet Archive Wayback Machine",
@@ -122,16 +106,18 @@
     "snapshots": [
       {
         "url": "https://github.com/OMNISAVALON/qholo-spec",
+        "status": 523,
         "success": false,
-        "note": "The read operation timed out"
+        "note": "wayback_rate_or_queue"
       },
       {
         "url": "https://omnisavalon-qholo-spec.static.hf.space/",
-        "success": false,
-        "note": "The read operation timed out"
+        "status": 200,
+        "archive_location": "https://web.archive.org/web/20261127214135/https://omnisavalon-qholo-spec.static.hf.space/index.html",
+        "success": true
       }
     ],
-    "elapsed_ms": 30754.8361
+    "elapsed_ms": 15570.6599
   },
   "windows_hkcu_registration": {
     "supported": true,
@@ -224,5 +210,5 @@
       }
     }
   },
-  "elapsed_ms": 44828.5499
+  "elapsed_ms": 22282.033
 }
