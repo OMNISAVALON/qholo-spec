@@ -16,10 +16,10 @@
         "agls_432_phi_hex": "5b4064a1c78f85becf9545d708e8626db7463ea3cfbd9cc8780ad880b423793f",
         "success": true,
         "calendar_url": "https://a.pool.opentimestamps.org/digest",
-        "ots_size_bytes": 272,
+        "ots_size_bytes": 307,
         "verified_ots_magic": true,
         "ots_rel_path": "registries/ots/README.md.ots",
-        "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI7/Y+FftFnf0iDUgTv1nXtoBjScDe5U46mZsEMEBcSkbwCF42nIBQnGsxCPAQTsT6E/ZK7Tyms7MXk4T5kwjxIGcuwP56DtYAdzkkmO7k3Oucn2BXArDuPdXNcRXIAlciCPEgJWKzBRudKdny+Lq9zpqfRsnPpZXnECrX1WpjFj53q7gI8CD9Kfp4BL67RaH3j57GlE9tmPA8HRvXvPhGWRnQfnU59AjxBGsJ+V/wCMFJk9wl0zCAAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+        "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI7/Y+FftFnf0iDUgTv1nXtoBjScDe5U46mZsEMEBcSkbwCI6WA7lTSf/YCPAgr2go7vYENU9UZBNhq0yZ7sv4izdWPlZYJ/+FSsOwVsYI8BBxiiEzMb9UBk8Izbm0YI4xCPEgHxT8ceFXoLsLb36oyOCecPyKS9h9B+63ZtXHvOa+OZcI8SD+P3SLabPsRaitdDkvKyYiZ3zwkO3Pt9T7qnfAKA6szAjwIINChX3tieR4NftybO3NKnO7ld4Cr2UfVyWayYgeWbFFCPEEawn/lfAI2gJBG8/Bi6EAg9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZw==",
         "errors": []
       },
       {
@@ -31,35 +31,35 @@
         "ots_size_bytes": 237,
         "verified_ots_magic": true,
         "ots_rel_path": "registries/ots/constellation_test_vectors.json.ots",
-        "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI+k+JJUOPL03VLE9qpX1rr2IJr9kDU3PfH6tQHEsqJHrwCG2laZk9hhB/CPAQ6OgoaVdK+5HSf2nlL/+hcgjwILkKGRt3dP3bmxK3W7vbRekhdtiwPZDPZh5gVYt0oM/vCPEgYPG+IxGJ6ooZ1+wwQQZzaqZI43wMxdrOXMIIoGBaMlAI8QRrCflg8AiIBEDAMhyxLQCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn",
+        "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI+k+JJUOPL03VLE9qpX1rr2IJr9kDU3PfH6tQHEsqJHrwCN4RHo8U+02PCPAQQdSCsRm2IR0CAqfBct8OlQjwIM0CehwA3M5YBFu+qYd6/wE8YJZyDXajZfYxQAIr25mACPEg7gq0lXZO5QVP/h2oeoDMgN8GuojI8z8s6Xs3IcM3puUI8QRrCf+W8AiWCPg8Pko50QCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn",
         "errors": []
       },
       {
         "artifact": "OMNISAVALON-QHolo-Constellation-Specimens.zip",
-        "sha256_hex": "7bcc5bb363ae816ab6cee2d509805dd5f72119a5c31fad736855300e9fa86216",
-        "agls_432_phi_hex": "18ff9f9a99b18ebcc4155aca2a1194b6ef27c94d6e7f15e024166976d4a0e159",
+        "sha256_hex": "68c20e7682043857a62dfc519578b71cc6a3c61f1ba1d927a6bd22d3405999ad",
+        "agls_432_phi_hex": "b07a0cc784bb8c7f8c2d023e1121c738d643af8454ee873a0fce9e39019b83b0",
         "success": true,
         "calendar_url": "https://a.pool.opentimestamps.org/digest",
-        "ots_size_bytes": 272,
+        "ots_size_bytes": 342,
         "verified_ots_magic": true,
         "ots_rel_path": "registries/ots/OMNISAVALON-QHolo-Constellation-Specimens.zip.ots",
-        "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIe8xbs2OugWq2zuLVCYBd1fchGaXDH61zaFUwDp+oYhbwCFSiINvUmTKqCPAQYly+k6UUtIzS1ihJny2d5wjxIBe3FAvSntdpwiQ1704EBz/V7q1PTrHwj7AUmQs6q8KkCPEg5cpQlOMwTH8YLtihTTxq/VoG6lzzHhiPZA1fafaBbScI8CCYCdBs7I8wCBnByoAxV8Lx+dOQ5RrmglGWExQfxXNZZQjxBGsJ+WHwCITyyck1XIorAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
+        "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIaMIOdoIEOFemLfxRlXi3HMajxh8bodknpr0i00BZma3wCBiAMt8GDYvHCPEgcJq5rLNU+kzg7o2jSdRQfN1azXWMsw+CN9g1UxFWOIgI8CCK6IY40P/zXC/1OXG20UIVZezpmaMdmSlbJcia0DvFRAjwEPHF0S0/czIIDxW/WutOVoAI8SAQor/6mVYqh+GJW4yOB4thym5w6vXfT/t2/yEGFFINaQjwII2VB/qyuLMhSr0emSibyQvahKyB4a8hNfzC0ybNm27tCPEglYFRsAou/98Tc8kroDX+XosTPfW26abIg6n3PNjhIhsI8QRrCf+X8AgumJOtQAgJHwCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn",
         "errors": []
       },
       {
         "artifact": "PRIOR_ART_MANIFEST.json",
-        "sha256_hex": "47447de8a89a7d0e7dc81972242e273b1503302b4790b1c59efa507fb397a64a",
-        "agls_432_phi_hex": "8d67bb21acfbf46167480489513b7065dbfffa742a8f23e68dae5ca5abac0837",
+        "sha256_hex": "529f6196bd3feae0063d47eb032d81df70c7152ddae53f848f94c95cf0167003",
+        "agls_432_phi_hex": "e3ce9dfd485e45e7c0e01c04fd48bd23ba993aeeff99dab292145709c0c5ac05",
         "success": true,
         "calendar_url": "https://a.pool.opentimestamps.org/digest",
-        "ots_size_bytes": 237,
+        "ots_size_bytes": 307,
         "verified_ots_magic": true,
         "ots_rel_path": "registries/ots/PRIOR_ART_MANIFEST.json.ots",
-        "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIR0R96KiafQ59yBlyJC4nOxUDMCtHkLHFnvpQf7OXpkrwCJDGdrGnLdhoCPAQGQb+QMR/J4Qa5SW85ugXZQjwIKYlnQqH7FY9lc9zWkcXC6KPrId6CyyT7mnMlJDc19lyCPEgaV+/m6ak0IUQNEYBbn1wTFOa2fUOfi3gMB+tIw73cWUI8QRrCfli8AgZz0Hz3yG22QCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn",
+        "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIUp9hlr0/6uAGPUfrAy2B33DHFS3a5T+Ej5TJXPAWcAPwCBHOT/N+sXkpCPAgbDSwMOK4GH2RMK2A7BborShHWHZsO2ovLMjHX+HZsN8I8BD7fdrhNJvEaZkihSFtxwshCPEg4Fl7Qt56rJr4yx8sMeDocoqkDY1KIFs2SOyH66k4xjII8CAOzaC7IL8dLhg4dzQjJ6qC1F/HZOuou0Godfi1yidS0gjxIM+WK6FqmP3oMDB1yfjO2Rosguo8kdsresfEQtuW0gx2CPEEawn/mPAIDqDI9BrIWFYAg9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZw==",
         "errors": []
       }
     ],
-    "elapsed_ms": 4358.7212
+    "elapsed_ms": 4278.7448
   },
   "software_heritage_swhid": {
     "success": true,
@@ -72,9 +72,12 @@
         "id": 2701974,
         "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2701974/",
         "save_request_status": "accepted",
-        "save_task_status": "pending",
+        "save_task_status": "succeeded",
+        "visit_status": "full",
+        "visit_date": "2026-11-27T21:43:09.747000+00:00",
         "save_request_date": "2026-11-27T21:42:59.375253+00:00",
-        "snapshot_swhid": null,
+        "snapshot_swhid": "swh:1:snp:db13b926ff33b5419054b9b3ab0207f1efd10ebb",
+        "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/db13b926ff33b5419054b9b3ab0207f1efd10ebb/",
         "success": true
       },
       {
@@ -82,9 +85,12 @@
         "id": 2701975,
         "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2701975/",
         "save_request_status": "accepted",
-        "save_task_status": "pending",
+        "save_task_status": "succeeded",
+        "visit_status": "full",
+        "visit_date": "2026-11-27T21:43:09.527000+00:00",
         "save_request_date": "2026-11-27T21:43:00.179156+00:00",
-        "snapshot_swhid": null,
+        "snapshot_swhid": "swh:1:snp:32cd703474fdd7b30060a9c2396c0392c1d10f3e",
+        "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/32cd703474fdd7b30060a9c2396c0392c1d10f3e/",
         "success": true
       },
       {
@@ -92,9 +98,12 @@
         "id": 2701976,
         "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2701976/",
         "save_request_status": "accepted",
-        "save_task_status": "pending",
+        "save_task_status": "succeeded",
+        "visit_status": "full",
+        "visit_date": "2026-11-27T21:43:09.583000+00:00",
         "save_request_date": "2026-11-27T21:43:01.184378+00:00",
-        "snapshot_swhid": null,
+        "snapshot_swhid": "swh:1:snp:ebc99ae99bf0698307966be8499b0c260942b325",
+        "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/ebc99ae99bf0698307966be8499b0c260942b325/",
         "success": true
       }
     ],
@@ -140,41 +149,14 @@
   "gated_next_actions": {
     "iana_media_type": {
       "success": true,
-      "dry_run": true,
+      "submitted_live": true,
+      "dry_run": false,
       "provider": "IANA Media Types (RFC 6838)",
       "form_url": "https://www.iana.org/form/media-types",
       "mime_type": "application/vnd.omnisavalon.qholo",
-      "fields_count": 28,
-      "fields_preview": {
-        "url": "",
-        "contact_name": "Ihor Dietochevskyi (Ігор Дєточевський / OMNISAVALON)",
-        "contact_email": "<creator-email-pending>",
-        "medianame": "application",
-        "subtype": "vnd.",
-        "shortname": "omnisavalon.qholo",
-        "mediatypes": "N/A",
-        "optparameters": "profile (optional string selector for container domain profile, never 'q')",
-        "encoding": "binary",
-        "encoding_notes": "16/14-byte offset-0 ASCII+NUL magic header + 32-byte AGLS-432-Phi seal + Origami-folded UTF-8 JSON envelope.",
-        "security": "Non-executable declarative container format enforcing executable_code=false in its canonical schema. Parsers must not evaluate payload data as code and should verify the embedded 32-byte AGLS-432-Phi seal prior to deserialization.",
-        "interop": "Platform-independent UTF-8/little-endian structure verified across Python, Rust (#![no_std]), and WASM32 reference verifiers. Globally collision-free extension distinct from HREM Research's TEM plug-in (.dm3/.dm4) and unrelated .holo microscopy/Elixir files.",
-        "spec": "https://github.com/OMNISAVALON/qholo-spec",
-        "apps": "Quantum-holographic memory crystal uniting structured knowledge, ZSV-8192 vectors (d=64..8192), origami folding, and 256-bit AGLS-432-Phi seals. Used across AVALON.OS, Avalon.Veritas, and OMNISAVALON tools.",
-        "fragment_identifier": "N/A",
-        "usage_restrictions": "None for reading/parsing; conformance with official OMNISAVALON brand requires valid offset-0 signature and AGLS-432-Phi verification.",
-        "provisional_registration": "No",
-        "deprecated_alias": "",
-        "magic": "AVALON_QHOLO_V8\\0 (hex 4156414c4f4e5f51484f4c4f5f563800 at offset 0)",
-        "ext": "qholo",
-        "filecode": "org.omnisavalon.qholo",
-        "oids": "",
-        "intent": "COMMON",
-        "usage": "Public specification published openly via OMNISAVALON/qholo-spec and Hugging Face.",
-        "general": "Globally collision-free extension distinct from HREM Research's TEM plug-in (.dm3/.dm4) and unrelated .holo microscopy/Elixir files.",
-        "coname": "Ihor Dietochevskyi (OMNISAVALON)",
-        "comail": "<creator-email-pending>",
-        "control": "Ihor Dietochevskyi (Ігор Дєточевський) / OMNISAVALON retains change control."
-      }
+      "contact_email_masked": "i.d***@gmail.com",
+      "submitted_utc": "2026-11-27T22:05:41.442426+00:00",
+      "receipt_file": "registries/IANA_SUBMISSION_RECEIPTS.json"
     },
     "zenodo_doi": {
       "success": true,
