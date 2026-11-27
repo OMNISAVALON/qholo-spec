@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "OMNISAVALON .qholo & Sovereign Continuum Format Constellation Specification (SKF-432)"
+message: "If you reference the .qholo, .avl, .w9p, .emo, .xeno, or .qfield specifications, please cite this canonical standard."
+type: software
+authors:
+  - family-names: "Dietochevskyi"
+    given-names: "Ihor"
+    alias: "Ігор Дєточевський / Игорь Деточевский / OMNISAVALON"
+date-released: "2026-11-27"
+license: "LicenseRef-OMNISAVALON-ASL-ULPF-4.0"
+repository-code: "https://github.com/OMNISAVALON/qholo-spec"
+keywords:
+  - qholo
+  - omnisavalon
+  - avalon-os
+  - holographic-memory
+  - agls-432-phi
+  - file-format-specification
