@@ -1,0 +1,73 @@
+{
+  "success": false,
+  "protocol": "OpenTimestamps (Bitcoin Calendar PendingAttestation)",
+  "dry_run": false,
+  "anchored_count": 0,
+  "receipts": [
+    {
+      "artifact": "README.md",
+      "sha256_hex": "eff63e15fb459dfd220d4813bf59d7b6806349c0dee54e3a999b0430405c4a46",
+      "agls_432_phi_hex": "5b4064a1c78f85becf9545d708e8626db7463ea3cfbd9cc8780ad880b423793f",
+      "success": false,
+      "calendar_url": "",
+      "ots_size_bytes": 0,
+      "verified_ots_magic": false,
+      "ots_rel_path": "",
+      "ots_proof_b64": "",
+      "errors": [
+        "https://a.pool.opentimestamps.org/digest: invalid_ots_magic",
+        "https://b.pool.opentimestamps.org/digest: invalid_ots_magic",
+        "https://alice.btc.calendar.opentimestamps.org/digest: invalid_ots_magic"
+      ]
+    },
+    {
+      "artifact": "constellation_test_vectors.json",
+      "sha256_hex": "fa4f8925438f2f4dd52c4f6aa57d6baf6209afd9035373df1fab501c4b2a247a",
+      "agls_432_phi_hex": "ceffbdf50de5af6accb592ec51debd2344a780962d95acbc10bcd8c0d98a6935",
+      "success": false,
+      "calendar_url": "",
+      "ots_size_bytes": 0,
+      "verified_ots_magic": false,
+      "ots_rel_path": "",
+      "ots_proof_b64": "",
+      "errors": [
+        "https://a.pool.opentimestamps.org/digest: invalid_ots_magic",
+        "https://b.pool.opentimestamps.org/digest: invalid_ots_magic",
+        "https://alice.btc.calendar.opentimestamps.org/digest: invalid_ots_magic"
+      ]
+    },
+    {
+      "artifact": "OMNISAVALON-QHolo-Constellation-Specimens.zip",
+      "sha256_hex": "0984f94ce6508b16434e373e17209145452428bf02454e4e07494749d9403f60",
+      "agls_432_phi_hex": "40eaf58f201c4ddb8ee371cad33d6b82f7dfec8cd0460066a975d52185dfea11",
+      "success": false,
+      "calendar_url": "",
+      "ots_size_bytes": 0,
+      "verified_ots_magic": false,
+      "ots_rel_path": "",
+      "ots_proof_b64": "",
+      "errors": [
+        "https://a.pool.opentimestamps.org/digest: invalid_ots_magic",
+        "https://b.pool.opentimestamps.org/digest: invalid_ots_magic",
+        "https://alice.btc.calendar.opentimestamps.org/digest: invalid_ots_magic"
+      ]
+    },
+    {
+      "artifact": "PRIOR_ART_MANIFEST.json",
+      "sha256_hex": "8e16dc0f897c0133ef4d5a93eb943d56d0baedf162b97a73b533d70607c56209",
+      "agls_432_phi_hex": "3dd48eef835a0af067d98228a6d2aa10886daf5db280dfd77dc30aea9c2d4126",
+      "success": false,
+      "calendar_url": "",
+      "ots_size_bytes": 0,
+      "verified_ots_magic": false,
+      "ots_rel_path": "",
+      "ots_proof_b64": "",
+      "errors": [
+        "https://a.pool.opentimestamps.org/digest: invalid_ots_magic",
+        "https://b.pool.opentimestamps.org/digest: invalid_ots_magic",
+        "https://alice.btc.calendar.opentimestamps.org/digest: invalid_ots_magic"
+      ]
+    }
+  ],
+  "elapsed_ms": 12283.9715
+}
