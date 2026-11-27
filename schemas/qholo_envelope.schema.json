@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OMNISAVALON Sovereign Constellation Envelope",
+  "type": "object",
+  "required": [
+    "format_family",
+    "format_id",
+    "extension",
+    "mime_type",
+    "ecosystem",
+    "creator",
+    "executable_code",
+    "resonance_hz",
+    "payload_agls_hex",
+    "payload"
+  ],
+  "properties": {
+    "format_family": {
+      "const": "OMNISAVALON_SOVEREIGN_CONSTELLATION"
+    },
+    "extension": {
+      "enum": [
+        ".qholo",
+        ".w9p",
+        ".emo",
+        ".xeno",
+        ".qfield"
+      ]
+    },
+    "executable_code": {
+      "const": false
+    },
+    "resonance_hz": {
+      "const": 432.0
+    },
+    "payload_agls_hex": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  }
+}
