@@ -1,0 +1,24 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "OMNISAVALON .qholo Specification & WASM32 Verifier",
+  "codeRepository": "https://github.com/OMNISAVALON/qholo-spec",
+  "dateCreated": "2026-11-27",
+  "programmingLanguage": [
+    "Python",
+    "JavaScript",
+    "WebAssembly",
+    "INTENT (.avl)"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Ihor",
+      "familyName": "Dietochevskyi",
+      "alternateName": [
+        "Ігор Дєточевський",
+        "Игорь Деточевский"
+      ]
+    }
+  ]
+}
