@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/vnd.omnisavalon.qholo">
+    <comment xml:lang="en">OMNISAVALON Sovereign OMNISAVALON_QHOLO_V8 Container (.qholo)</comment>
+    <comment xml:lang="ru">Суверенный голографический контейнер OMNISAVALON (.qholo)</comment>
+    <magic priority="85">
+      <match type="string" value="AVALON_QHOLO_V8\x00" offset="0"/>
+    </magic>
+    <glob pattern="*.qholo"/>
+  </mime-type>
+  <mime-type type="application/vnd.omnisavalon.avl">
+    <comment xml:lang="en">OMNISAVALON INTENT Sovereign Continuum Declaration (.avl)</comment>
+    <comment xml:lang="ru">Декларативный континуум намерений OMNISAVALON (.avl)</comment>
+    <sub-class-of type="text/plain"/>
+    <magic priority="85">
+      <match type="string" value="@avalon_omni_unity_seal" offset="0:512"/>
+      <match type="string" value="module Avalon." offset="0:512"/>
+    </magic>
+    <glob pattern="*.avl"/>
+  </mime-type>
+  <mime-type type="application/vnd.omnisavalon.w9p">
+    <comment xml:lang="en">OMNISAVALON Sovereign OMNISAVALON_W9P_V9 Container (.w9p)</comment>
+    <comment xml:lang="ru">Суверенный голографический контейнер OMNISAVALON (.w9p)</comment>
+    <magic priority="85">
+      <match type="string" value="AVALON_W9P_V9\x00" offset="0"/>
+    </magic>
+    <glob pattern="*.w9p"/>
+  </mime-type>
+  <mime-type type="application/vnd.omnisavalon.emo">
+    <comment xml:lang="en">OMNISAVALON Sovereign OMNISAVALON_EMO_432 Container (.emo)</comment>
+    <comment xml:lang="ru">Суверенный голографический контейнер OMNISAVALON (.emo)</comment>
+    <magic priority="85">
+      <match type="string" value="AVALON_EMO_432\x00\x00" offset="0"/>
+    </magic>
+    <glob pattern="*.emo"/>
+  </mime-type>
+  <mime-type type="application/vnd.omnisavalon.xeno">
+    <comment xml:lang="en">OMNISAVALON Sovereign OMNISAVALON_XENO_432 Container (.xeno)</comment>
+    <comment xml:lang="ru">Суверенный голографический контейнер OMNISAVALON (.xeno)</comment>
+    <magic priority="85">
+      <match type="string" value="AVALON_XENO_432\x00" offset="0"/>
+    </magic>
+    <glob pattern="*.xeno"/>
+  </mime-type>
+  <mime-type type="application/vnd.omnisavalon.qfield">
+    <comment xml:lang="en">OMNISAVALON Sovereign OMNISAVALON_QFIELD_9 Container (.qfield)</comment>
+    <comment xml:lang="ru">Суверенный голографический контейнер OMNISAVALON (.qfield)</comment>
+    <magic priority="85">
+      <match type="string" value="AVALON_QFIELD_9\x00" offset="0"/>
+    </magic>
+    <glob pattern="*.qfield"/>
+  </mime-type>
+</mime-info>
