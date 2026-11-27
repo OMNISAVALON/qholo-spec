@@ -1,0 +1,13 @@
+# OMNISAVALON .qholo — Wikidata QuickStatements V1
+# Creator: Ігор Дєточевський • Игорь Деточевский • Ihor Dietochevskyi (OMNISAVALON • C1)
+CREATE
+LAST	Len	"OMNISAVALON .qholo file format"
+LAST	Lru	"Формат файлов .qholo Экосистемы OMNISAVALON"
+LAST	Luk	"Формат файлів .qholo Екосистеми OMNISAVALON"
+LAST	Den	"Quantum-holographic declarative memory container format sealed with AGLS-432-Phi"
+LAST	Dru	"Квантово-голографический декларативный контейнер памяти Экосистемы OMNISAVALON"
+LAST	P31	Q235557
+LAST	P1195	"qholo"
+LAST	P1163	"application/vnd.omnisavalon.qholo"
+LAST	P4152	"4156414C4F4E5F51484F4C4F5F563800"
+LAST	P856	"https://github.com/OMNISAVALON/qholo-spec"
