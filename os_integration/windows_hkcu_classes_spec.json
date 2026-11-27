@@ -1,0 +1,48 @@
+{
+  "registry_root": "HKEY_CURRENT_USER\\Software\\Classes",
+  "creator": "Ігор Дєточевський • Игорь Деточевский • Ihor Dietochevskyi (OMNISAVALON • C1)",
+  "extensions": [
+    {
+      "extension": ".qholo",
+      "prog_id": "OMNISAVALON.QHolo.Crystal",
+      "content_type": "application/vnd.omnisavalon.qholo",
+      "perceived_type": "data",
+      "description": "OMNISAVALON OMNISAVALON_QHOLO_V8"
+    },
+    {
+      "extension": ".avl",
+      "prog_id": "OMNISAVALON.Avl.Continuum",
+      "content_type": "application/vnd.omnisavalon.avl",
+      "perceived_type": "text",
+      "description": "OMNISAVALON OMNISAVALON_AVL_INTENT"
+    },
+    {
+      "extension": ".w9p",
+      "prog_id": "OMNISAVALON.W9P.Photonic",
+      "content_type": "application/vnd.omnisavalon.w9p",
+      "perceived_type": "data",
+      "description": "OMNISAVALON OMNISAVALON_W9P_V9"
+    },
+    {
+      "extension": ".emo",
+      "prog_id": "OMNISAVALON.Emo.WavePacket",
+      "content_type": "application/vnd.omnisavalon.emo",
+      "perceived_type": "data",
+      "description": "OMNISAVALON OMNISAVALON_EMO_432"
+    },
+    {
+      "extension": ".xeno",
+      "prog_id": "OMNISAVALON.Xeno.Capsule",
+      "content_type": "application/vnd.omnisavalon.xeno",
+      "perceived_type": "data",
+      "description": "OMNISAVALON OMNISAVALON_XENO_432"
+    },
+    {
+      "extension": ".qfield",
+      "prog_id": "OMNISAVALON.QField.Resonance",
+      "content_type": "application/vnd.omnisavalon.qfield",
+      "perceived_type": "data",
+      "description": "OMNISAVALON OMNISAVALON_QFIELD_9"
+    }
+  ]
+}
