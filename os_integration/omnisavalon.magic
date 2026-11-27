@@ -1,0 +1,32 @@
+# OMNISAVALON Sovereign Continuum Format Constellation (libmagic)
+# Creator: Ігор Дєточевський • Игорь Деточевский • Ihor Dietochevskyi (OMNISAVALON • C1)
+
+# .qholo — application/vnd.omnisavalon.qholo
+0	string	AVALON_QHOLO_V8\0	OMNISAVALON OMNISAVALON_QHOLO_V8 holographic container (.qholo)
+!:mime	application/vnd.omnisavalon.qholo
+!:ext	qholo
+
+# .avl — application/vnd.omnisavalon.avl
+0	search/512	@avalon_omni_unity_seal	OMNISAVALON sealed INTENT continuum (.avl)
+!:mime	application/vnd.omnisavalon.avl
+!:ext	avl
+
+# .w9p — application/vnd.omnisavalon.w9p
+0	string	AVALON_W9P_V9\0	OMNISAVALON OMNISAVALON_W9P_V9 holographic container (.w9p)
+!:mime	application/vnd.omnisavalon.w9p
+!:ext	w9p
+
+# .emo — application/vnd.omnisavalon.emo
+0	string	AVALON_EMO_432\0\0	OMNISAVALON OMNISAVALON_EMO_432 holographic container (.emo)
+!:mime	application/vnd.omnisavalon.emo
+!:ext	emo
+
+# .xeno — application/vnd.omnisavalon.xeno
+0	string	AVALON_XENO_432\0	OMNISAVALON OMNISAVALON_XENO_432 holographic container (.xeno)
+!:mime	application/vnd.omnisavalon.xeno
+!:ext	xeno
+
+# .qfield — application/vnd.omnisavalon.qfield
+0	string	AVALON_QFIELD_9\0	OMNISAVALON OMNISAVALON_QFIELD_9 holographic container (.qfield)
+!:mime	application/vnd.omnisavalon.qfield
+!:ext	qfield
