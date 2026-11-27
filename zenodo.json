@@ -1,0 +1,21 @@
+{
+  "title": "OMNISAVALON .qholo & Sovereign Continuum Format Constellation Specification (.qholo, .avl, .w9p, .emo, .xeno, .qfield)",
+  "upload_type": "software",
+  "publication_date": "2026-11-27",
+  "creators": [
+    {
+      "name": "Dietochevskyi, Ihor",
+      "affiliation": "OMNISAVALON (Prague, Czech Republic)"
+    }
+  ],
+  "description": "Canonical technical specification, byte-offset-0 magic registry, JSON Schema, OS MIME/UTI definitions, and WebAssembly AGLS-432-Phi reference verifier for the .qholo holographic memory crystal format and its companion OMNISAVALON format family (.avl, .w9p, .emo, .xeno, .qfield).",
+  "access_right": "open",
+  "keywords": [
+    "qholo",
+    "OMNISAVALON",
+    "AVALON.OS",
+    "AGLS-432-Phi",
+    "holographic memory",
+    "RFC 6838"
+  ]
+}
