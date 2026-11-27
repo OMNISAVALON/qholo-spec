@@ -1,0 +1,102 @@
+{
+  "creator": "Ігор Дєточевський • Игорь Деточевский • Ihor Dietochevskyi (OMNISAVALON • C1)",
+  "UTExportedTypeDeclarations": [
+    {
+      "UTTypeIdentifier": "org.omnisavalon.qholo",
+      "UTTypeDescription": "OMNISAVALON OMNISAVALON_QHOLO_V8 (.qholo)",
+      "UTTypeConformsTo": [
+        "public.data"
+      ],
+      "UTTypeReferenceURL": "https://github.com/OMNISAVALON/qholo-spec",
+      "UTTypeTagSpecification": {
+        "public.filename-extension": [
+          "qholo"
+        ],
+        "public.mime-type": [
+          "application/vnd.omnisavalon.qholo"
+        ]
+      }
+    },
+    {
+      "UTTypeIdentifier": "org.omnisavalon.avl",
+      "UTTypeDescription": "OMNISAVALON OMNISAVALON_AVL_INTENT (.avl)",
+      "UTTypeConformsTo": [
+        "public.plain-text",
+        "public.source-code"
+      ],
+      "UTTypeReferenceURL": "https://github.com/OMNISAVALON/qholo-spec",
+      "UTTypeTagSpecification": {
+        "public.filename-extension": [
+          "avl"
+        ],
+        "public.mime-type": [
+          "application/vnd.omnisavalon.avl"
+        ]
+      }
+    },
+    {
+      "UTTypeIdentifier": "org.omnisavalon.w9p",
+      "UTTypeDescription": "OMNISAVALON OMNISAVALON_W9P_V9 (.w9p)",
+      "UTTypeConformsTo": [
+        "public.data"
+      ],
+      "UTTypeReferenceURL": "https://github.com/OMNISAVALON/qholo-spec",
+      "UTTypeTagSpecification": {
+        "public.filename-extension": [
+          "w9p"
+        ],
+        "public.mime-type": [
+          "application/vnd.omnisavalon.w9p"
+        ]
+      }
+    },
+    {
+      "UTTypeIdentifier": "org.omnisavalon.emo",
+      "UTTypeDescription": "OMNISAVALON OMNISAVALON_EMO_432 (.emo)",
+      "UTTypeConformsTo": [
+        "public.data"
+      ],
+      "UTTypeReferenceURL": "https://github.com/OMNISAVALON/qholo-spec",
+      "UTTypeTagSpecification": {
+        "public.filename-extension": [
+          "emo"
+        ],
+        "public.mime-type": [
+          "application/vnd.omnisavalon.emo"
+        ]
+      }
+    },
+    {
+      "UTTypeIdentifier": "org.omnisavalon.xeno",
+      "UTTypeDescription": "OMNISAVALON OMNISAVALON_XENO_432 (.xeno)",
+      "UTTypeConformsTo": [
+        "public.data"
+      ],
+      "UTTypeReferenceURL": "https://github.com/OMNISAVALON/qholo-spec",
+      "UTTypeTagSpecification": {
+        "public.filename-extension": [
+          "xeno"
+        ],
+        "public.mime-type": [
+          "application/vnd.omnisavalon.xeno"
+        ]
+      }
+    },
+    {
+      "UTTypeIdentifier": "org.omnisavalon.qfield",
+      "UTTypeDescription": "OMNISAVALON OMNISAVALON_QFIELD_9 (.qfield)",
+      "UTTypeConformsTo": [
+        "public.data"
+      ],
+      "UTTypeReferenceURL": "https://github.com/OMNISAVALON/qholo-spec",
+      "UTTypeTagSpecification": {
+        "public.filename-extension": [
+          "qfield"
+        ],
+        "public.mime-type": [
+          "application/vnd.omnisavalon.qfield"
+        ]
+      }
+    }
+  ]
+}
