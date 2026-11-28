@@ -4,16 +4,29 @@
       "success": true,
       "dry_run": false,
       "provider": "IANA Media Types (RFC 6838)",
+      "ticket_id": "IANA #1498147",
+      "ticket_subject": "[IANA #1498147] application/vnd.omnisavalon.qholo registration request",
+      "assigned_specialist": "David Dong (IANA Services Sr. Specialist <iana-mime@iana.org>)",
+      "current_stage": "AWAITING_PUBLIC_MAILING_LIST_CONSENT_REPLY",
       "status": 200,
       "final_url": "https://www.iana.org/form/media-types",
       "extension": ".qholo",
       "mime_type": "application/vnd.omnisavalon.qholo",
       "contact_email_masked": "i.d***@gmail.com",
+      "zenodo_doi": "10.5281/zenodo.24628193",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.24628193",
       "validation_errors": [],
-      "response_excerpt": "Submission accepted Domains Protocols Numbers About Thank you for your request. Your application has been submitted and added to the processing queue. The ticket number assigned to your request and a copy of your application have been sent to your email account for your records. You should hear from a staff member within 1-2 business days. Requests to add entries to \"First Come First Served\" registries are typically ",
+      "response_excerpt": "Submission accepted Domains Protocols Numbers About Thank you for your request. Your application has been submitted and added to the processing queue.",
       "submitted_utc": "2026-11-27T22:05:41.442426+00:00"
     }
   },
-  "updated_utc": "2026-11-27T22:05:41.442426+00:00",
+  "companion_queue": [
+    "application/vnd.omnisavalon.avl",
+    "application/vnd.omnisavalon.w9p",
+    "application/vnd.omnisavalon.emo",
+    "application/vnd.omnisavalon.xeno",
+    "application/vnd.omnisavalon.qfield"
+  ],
+  "updated_utc": "2026-11-28T13:06:30+00:00",
   "creator": "Ігор Дєточевський • Игорь Деточевский • Ihor Dietochevskyi (OMNISAVALON • C1)"
 }
