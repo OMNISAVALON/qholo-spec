@@ -10,10 +10,10 @@
       "agls_432_phi_hex": "5b4064a1c78f85becf9545d708e8626db7463ea3cfbd9cc8780ad880b423793f",
       "success": true,
       "calendar_url": "https://a.pool.opentimestamps.org/digest",
-      "ots_size_bytes": 307,
+      "ots_size_bytes": 272,
       "verified_ots_magic": true,
       "ots_rel_path": "registries/ots/README.md.ots",
-      "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI7/Y+FftFnf0iDUgTv1nXtoBjScDe5U46mZsEMEBcSkbwCI6WA7lTSf/YCPAgr2go7vYENU9UZBNhq0yZ7sv4izdWPlZYJ/+FSsOwVsYI8BBxiiEzMb9UBk8Izbm0YI4xCPEgHxT8ceFXoLsLb36oyOCecPyKS9h9B+63ZtXHvOa+OZcI8SD+P3SLabPsRaitdDkvKyYiZ3zwkO3Pt9T7qnfAKA6szAjwIINChX3tieR4NftybO3NKnO7ld4Cr2UfVyWayYgeWbFFCPEEawn/lfAI2gJBG8/Bi6EAg9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZw==",
+      "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI7/Y+FftFnf0iDUgTv1nXtoBjScDe5U46mZsEMEBcSkbwCB/yYuaaR9KxCPAQuLgNhAeQ8f6EiXgyZMEaOgjwIC2NzrlvvgLML+0PGZ6VIm3BroALECZNkyMoKw+hqvLVCPEgyGNADWvm1+Bvl0zMqpJuJGhbE+e2+R0dIZl91U3HJbUI8CADzPNh+/IfTs9+q55H+74hjiEBpe+U9GiLT7k5PsXO3AjxBGsK+GnwCK41K8hvSkPPAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
       "errors": []
     },
     {
@@ -22,10 +22,10 @@
       "agls_432_phi_hex": "ceffbdf50de5af6accb592ec51debd2344a780962d95acbc10bcd8c0d98a6935",
       "success": true,
       "calendar_url": "https://a.pool.opentimestamps.org/digest",
-      "ots_size_bytes": 237,
+      "ots_size_bytes": 307,
       "verified_ots_magic": true,
       "ots_rel_path": "registries/ots/constellation_test_vectors.json.ots",
-      "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI+k+JJUOPL03VLE9qpX1rr2IJr9kDU3PfH6tQHEsqJHrwCN4RHo8U+02PCPAQQdSCsRm2IR0CAqfBct8OlQjwIM0CehwA3M5YBFu+qYd6/wE8YJZyDXajZfYxQAIr25mACPEg7gq0lXZO5QVP/h2oeoDMgN8GuojI8z8s6Xs3IcM3puUI8QRrCf+W8AiWCPg8Pko50QCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn",
+      "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEI+k+JJUOPL03VLE9qpX1rr2IJr9kDU3PfH6tQHEsqJHrwCPU9ykW2do45CPAQcCKxnFlmAVVa9tsdqQ3B0AjwIHFSX5957jVccTLNAtYs65fQTNkxB6sqVEQZR9FgWTnRCPAg5Wvfa8iW2VmxWrceH7o5ZusIKevlczNpoKE9wDX7tgQI8CC6n7uLqmHQyvLHefFmOnws7DyUB6vWTjjSLZGUkVLD4wjwIGE3+nLaqrVQ8Obj21epDhFmd5lkaupA5T2vKpQV3B+ACPEEawr4a/AI0mqPqLDE/5gAg9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZw==",
       "errors": []
     },
     {
@@ -34,10 +34,10 @@
       "agls_432_phi_hex": "b07a0cc784bb8c7f8c2d023e1121c738d643af8454ee873a0fce9e39019b83b0",
       "success": true,
       "calendar_url": "https://a.pool.opentimestamps.org/digest",
-      "ots_size_bytes": 342,
+      "ots_size_bytes": 272,
       "verified_ots_magic": true,
       "ots_rel_path": "registries/ots/OMNISAVALON-QHolo-Constellation-Specimens.zip.ots",
-      "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIaMIOdoIEOFemLfxRlXi3HMajxh8bodknpr0i00BZma3wCBiAMt8GDYvHCPEgcJq5rLNU+kzg7o2jSdRQfN1azXWMsw+CN9g1UxFWOIgI8CCK6IY40P/zXC/1OXG20UIVZezpmaMdmSlbJcia0DvFRAjwEPHF0S0/czIIDxW/WutOVoAI8SAQor/6mVYqh+GJW4yOB4thym5w6vXfT/t2/yEGFFINaQjwII2VB/qyuLMhSr0emSibyQvahKyB4a8hNfzC0ybNm27tCPEglYFRsAou/98Tc8kroDX+XosTPfW26abIg6n3PNjhIhsI8QRrCf+X8AgumJOtQAgJHwCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn",
+      "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIaMIOdoIEOFemLfxRlXi3HMajxh8bodknpr0i00BZma3wCHB2upE3GviaCPEg/+iyLgdqzXIVnaw6geVWav+kPrzILh/DVehzO7ybcNUI8BByS6YLxt8Oq1vP1XPTe6eECPEgTH33e8lKN0c6lmuNbpyWY76i/M9vvehOTUeKIunaT0YI8CAeCmdOebNN+UF3qmE1RKjJEr7B8eQAX3FvidYtvtZd6gjxBGsK+GzwCM2x4J+OmHkXAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
       "errors": []
     },
     {
@@ -49,9 +49,9 @@
       "ots_size_bytes": 307,
       "verified_ots_magic": true,
       "ots_rel_path": "registries/ots/PRIOR_ART_MANIFEST.json.ots",
-      "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIUp9hlr0/6uAGPUfrAy2B33DHFS3a5T+Ej5TJXPAWcAPwCBHOT/N+sXkpCPAgbDSwMOK4GH2RMK2A7BborShHWHZsO2ovLMjHX+HZsN8I8BD7fdrhNJvEaZkihSFtxwshCPEg4Fl7Qt56rJr4yx8sMeDocoqkDY1KIFs2SOyH66k4xjII8CAOzaC7IL8dLhg4dzQjJ6qC1F/HZOuou0Godfi1yidS0gjxIM+WK6FqmP3oMDB1yfjO2Rosguo8kdsresfEQtuW0gx2CPEEawn/mPAIDqDI9BrIWFYAg9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZw==",
+      "ots_proof_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIUp9hlr0/6uAGPUfrAy2B33DHFS3a5T+Ej5TJXPAWcAPwCO5R2jAJT6dFCPAg61t+hHqHv5Q8C5B+CKe7r7sU/eFWtXUmY3XP8Pp3JrII8SAC9TDoCnse1ljjAJxEYCM5R9cL9gmkfOotVtO2zIB1cQjwEK7vxIy3ID6wAlpq/GzSuIUI8SC7+cmRrQHchngCxaAbNFGhDQQeco/8d6MA/oLOL68PDAjxINjnsVZsKpYvHJhI4su70HZTfzXMaFJ+VvnQA7ENEKVnCPEEawr4bfAIxZSF6uy8mu0Ag9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZw==",
       "errors": []
     }
   ],
-  "elapsed_ms": 4278.7448
+  "elapsed_ms": 6267.4927
 }
