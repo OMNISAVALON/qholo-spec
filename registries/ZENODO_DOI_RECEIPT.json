@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "dry_run": false,
+  "provider": "Zenodo CERN",
+  "deposition_id": 24628193,
+  "doi": "10.5281/zenodo.24628193",
+  "conceptdoi": "10.5281/zenodo.24628192",
+  "record_url": "https://zenodo.org/record/24628193",
+  "doi_url": "https://doi.org/10.5281/zenodo.24628193",
+  "badge_url": "https://zenodo.org/badge/doi/10.5281%2Fzenodo.24628193.svg",
+  "files_uploaded": [
+    "OMNISAVALON-QHolo-Constellation-Specimens.zip",
+    "README.md",
+    "constellation_test_vectors.json"
+  ],
+  "published_utc": "2026-11-28T13:06:20.926502+00:00",
+  "elapsed_ms": 5979.8849,
+  "creator": "Ігор Дєточевський • Игорь Деточевский • Ihor Dietochevskyi (OMNISAVALON • C1)",
+  "sovereign_code": "СКФ-432"
+}
