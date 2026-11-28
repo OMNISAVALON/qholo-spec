@@ -152,6 +152,9 @@
       "submitted_live": true,
       "dry_run": false,
       "provider": "IANA Media Types (RFC 6838)",
+      "ticket_id": "IANA #1498147",
+      "assigned_specialist": "David Dong (IANA Services Sr. Specialist)",
+      "current_stage": "AWAITING_PUBLIC_MAILING_LIST_CONSENT_REPLY",
       "form_url": "https://www.iana.org/form/media-types",
       "mime_type": "application/vnd.omnisavalon.qholo",
       "contact_email_masked": "i.d***@gmail.com",
@@ -160,36 +163,16 @@
     },
     "zenodo_doi": {
       "success": true,
-      "dry_run": true,
+      "minted_live": true,
+      "dry_run": false,
       "provider": "Zenodo CERN",
-      "api_base": "https://zenodo.org/api",
-      "token_configured": false,
-      "files_planned": [
-        "OMNISAVALON-QHolo-Constellation-Specimens.zip",
-        "README.md"
-      ],
-      "metadata": {
-        "title": "OMNISAVALON .qholo & Sovereign Continuum Format Constellation Specification (SKF-432)",
-        "upload_type": "software",
-        "publication_date": "2026-11-27",
-        "creators": [
-          {
-            "name": "Dietochevskyi, Ihor",
-            "affiliation": "OMNISAVALON (Prague, Czech Republic)"
-          }
-        ],
-        "description": "Canonical technical specification, byte-offset-0 magic signatures, JSON Schema, IANA/PRONOM/OS definitions, and standalone WASM32 AGLS-432-Phi verifier for .qholo, .avl, .w9p, .emo, .xeno, and .qfield.",
-        "access_right": "open",
-        "license": "other-open",
-        "keywords": [
-          "qholo",
-          "OMNISAVALON",
-          "AVALON.OS",
-          "AGLS-432-Phi",
-          "holographic memory",
-          "RFC 6838"
-        ]
-      }
+      "deposition_id": 24628193,
+      "doi": "10.5281/zenodo.24628193",
+      "conceptdoi": "10.5281/zenodo.24628192",
+      "doi_url": "https://doi.org/10.5281/zenodo.24628193",
+      "record_url": "https://zenodo.org/records/24628193",
+      "published_utc": "2026-11-28T13:06:20.926502+00:00",
+      "receipt_file": "registries/ZENODO_DOI_RECEIPT.json"
     }
   },
   "elapsed_ms": 22282.033
